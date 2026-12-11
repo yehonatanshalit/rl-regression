@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rl-regression"
+version = "0.1.0"
+description = "Paired regression checks for simulation policies"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+rl-regression = "rl_regression.__main__:main"
