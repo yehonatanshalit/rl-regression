@@ -1,5 +1,7 @@
 # RL Regression
 
+[![CI](https://github.com/yehonatanshalit/rl-regression/actions/workflows/ci.yml/badge.svg)](https://github.com/yehonatanshalit/rl-regression/actions/workflows/ci.yml)
+
 Compare policy evaluations on the same simulation scenarios and episode seeds.
 The Python API accepts episode metrics from any simulator. The first adapter reads
 AI Humanoid frame traces without importing its simulator or loading weights.
@@ -30,3 +32,10 @@ The Humanoid adapter reports standing sample fraction, both-feet contact
 fraction, and mean angular speed in rad/s. Fractions describe recorded
 samples and do not estimate unsampled time, penalize early termination, or
 measure sustained recovery.
+
+## Development
+
+```sh
+python -m pip install -e ".[test]"
+pytest
+```
